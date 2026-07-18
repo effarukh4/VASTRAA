@@ -1,0 +1,15 @@
+[
+  { "id": "m1", "category": "Men", "name": "Embroidered Shalwar Kameez", "price": 3500, "fabric": "Cotton blend", "image": "/images/shalwar-kameez.jpg" },
+  { "id": "m2", "category": "Men", "name": "Classic Polo T-Shirt", "price": 2200, "fabric": "Pique cotton", "image": "/images/polo-shirt.jpg" },
+  { "id": "m3", "category": "Men", "name": "Chino Pants", "price": 3200, "fabric": "Cotton twill", "image": "/images/chino-pants.jpg" },
+  { "id": "m4", "category": "Men", "name": "Leather Mules", "price": 3800, "fabric": "Genuine leather", "image": "/images/mules.jpg" },
+  { "id": "w1", "category": "Women", "name": "Embroidered Shirt", "price": 2800, "fabric": "Lawn cotton", "image": "/images/womens-shirt.jpg" },
+  { "id": "w2", "category": "Women", "name": "Straight-Fit Trouser", "price": 2400, "fabric": "Cotton blend", "image": "/images/trouser.jpg" },
+  { "id": "w3", "category": "Women", "name": "Printed Chiffon Dupatta", "price": 1500, "fabric": "Chiffon", "image": "/images/dupatta.jpg" },
+  { "id": "w4", "category": "Women", "name": "Casual Slides", "price": 2000, "fabric": "Rubber & leather", "image": "/images/slides.jpg" },
+  { "id": "w5", "category": "Women", "name": "Block Heels", "price": 3200, "fabric": "Synthetic leather", "image": "/images/heels.jpg" },
+  { "id": "a1", "category": "Accessories", "name": "Leather Handbag", "price": 4500, "fabric": "Genuine leather", "image": "/images/handbag.jpg" },
+  { "id": "a2", "category": "Accessories", "name": "Canvas Tote Bag", "price": 2800, "fabric": "Canvas", "image": "/images/tote-bag.jpg" },
+  { "id": "a3", "category": "Accessories", "name": "Bifold Leather Wallet", "price": 2200, "fabric": "Genuine leather", "image": "/images/wallet.jpg" },
+  { "id": "a4", "category": "Accessories", "name": "Cardholder Wallet", "price": 1500, "fabric": "Genuine leather", "image": "/images/cardholder.jpg" }
+]
